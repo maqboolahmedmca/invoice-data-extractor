@@ -1,0 +1,58 @@
+{
+  "invoice_number": "INVOICE#",
+  "invoice_date_utc": "2016-02-18T00:00:00Z",
+  "supplier": {
+    "name": "StenoMed, Inc. Corporate Office",
+    "address": "8504 N. 128th E. Ave.",
+    "contact": "405-324-0527",
+    "tax_id": "not provided"
+  },
+  "buyer": {
+    "name": "OUHSC Department of Urology",
+    "address": "920 S. L. Young Blvd., WP3150",
+    "contact": "mary@kcampbellepa.com",
+    "tax_id": "not provided"
+  },
+  "items": [
+    {
+      "description": "Bob D. Smith, MD O11 -pI",
+      "quantity": "2,106",
+      "unit_price": "231.66",
+      "total_price": "231.66"
+    },
+    {
+      "description": "Sally Brown, MD on|Lr- PL",
+      "quantity": "2,359",
+      "unit_price": "259.49",
+      "total_price": "259.49"
+    },
+    {
+      "description": "Sue Allen, MD olL3-Dl",
+      "quantity": "271",
+      "unit_price": "2431",
+      "total_price": "2431"
+    },
+    {
+      "description": "Tom Wilson, MD onfL]-De",
+      "quantity": "697",
+      "unit_price": "16.67",
+      "total_price": "16.67"
+    },
+    {
+      "description": "John Watson, MD onfL3-D@",
+      "quantity": "81",
+      "unit_price": "891",
+      "total_price": "891"
+    }
+  ],
+  "subtotal": "601.04",
+  "taxes": [
+    {
+      "type": "not provided",
+      "amount": "not provided"
+    }
+  ],
+  "total_amount": "601.04",
+  "currency": "not provided",
+  "payment_terms": "Due on receipt"
+}

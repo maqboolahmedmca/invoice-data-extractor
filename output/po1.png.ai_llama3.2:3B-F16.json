@@ -1,0 +1,54 @@
+{
+  "invoice_number": "PO-001",
+  "invoice_date_utc": "2021-06-22T00:00:00+00:00",
+  "supplier": {
+    "name": "Green! Materials LLC",
+    "address": "#34, Car street, City park, Honk Kong",
+    "contact": "+123456789",
+    "tax_id": "576832"
+  },
+  "buyer": {
+    "name": "Ad4tech Material LLC",
+    "address": "67h, Martin street, Alexander road",
+    "contact": "ad4example@gmail.com",
+    "tax_id": "576832"
+  },
+  "items": [
+    {
+      "description": "Desktop furniture",
+      "quantity": "1",
+      "unit_price": "232.00",
+      "total_price": "232.00"
+    },
+    {
+      "description": "Plumbing and electrical services",
+      "quantity": "2",
+      "unit_price": "514.00",
+      "total_price": "1028.00"
+    },
+    {
+      "description": "Water tank repair works",
+      "quantity": "2",
+      "unit_price": "152.00",
+      "total_price": "304.00"
+    }
+  ],
+  "subtotal": "1564.00",
+  "taxes": [
+    {
+      "type": "unknown",
+      "amount": "232.00"
+    },
+    {
+      "type": "unknown",
+      "amount": "1028.00"
+    },
+    {
+      "type": "unknown",
+      "amount": "304.00"
+    }
+  ],
+  "total_amount": "1564.00",
+  "currency": "unknown",
+  "payment_terms": "unknown"
+}

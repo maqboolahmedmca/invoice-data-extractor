@@ -1,0 +1,50 @@
+{
+  "invoice_number": "8873632",
+  "invoice_date_utc": "2021-10-01T00:00:00Z",
+  "supplier": {
+    "name": "VENTOR",
+    "address": "MHC Automation, 12000 Portland Ave S, Burnsville, MN 55337",
+    "contact": "PHONE: 1234 567 891",
+    "tax_id": ""
+  },
+  "buyer": {
+    "name": "Healthcare Freight and Supply",
+    "address": "PO Box 1028, Riverside, CA 92501",
+    "contact": "Phone: 356-458-2268, Fax: Enter fax",
+    "tax_id": ""
+  },
+  "items": [
+    {
+      "description": "Safety Glasses - Clear",
+      "quantity": "50 EA",
+      "unit_price": "7.00",
+      "total_price": "350.00"
+    },
+    {
+      "description": "Rubber Gloves - Large",
+      "quantity": "25 EA",
+      "unit_price": "9.00",
+      "total_price": "225.00"
+    },
+    {
+      "description": "Potassium lodide Pillows 1CS",
+      "quantity": "1CS",
+      "unit_price": "500.00",
+      "total_price": "500.00"
+    }
+  ],
+  "subtotal": "1075.00",
+  "taxes": [
+    {
+      "type": "SALES TAX",
+      "amount": "86.00"
+    },
+    {
+      "type": "SHIPPING & HANDLING",
+      "amount": "0.00"
+    }
+  ],
+  "total_amount": "1261.00",
+  "currency": "USD",
+  "payment_terms": ""
+}

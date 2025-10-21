@@ -1,0 +1,64 @@
+{
+  "invoice_number": "012345",
+  "invoice_date_utc": "2022-01-10T00:00:00Z",
+  "supplier": {
+    "name": "ABC Customer",
+    "address": "Street, City\nUnited States of America",
+    "contact": "800-234-0012\ncustomer@customer-email.com",
+    "tax_id": "Unknown"
+  },
+  "buyer": {
+    "name": "XYZ Vendor",
+    "address": "Vendor Location, City\nUnited States Of America",
+    "contact": "800-123-4567\nvendor@vendor-email.com",
+    "tax_id": "Unknown"
+  },
+  "items": [
+    {
+      "description": "HP Color Print Catridge",
+      "quantity": "10",
+      "unit_price": "55.00",
+      "total_price": "550.00"
+    },
+    {
+      "description": "HP Printer Paper",
+      "quantity": "100",
+      "unit_price": "10.00 USD",
+      "total_price": "1000.00"
+    },
+    {
+      "description": "Viking A4 Economy Copier",
+      "quantity": "3",
+      "unit_price": "5.00",
+      "total_price": "150.00"
+    },
+    {
+      "description": "3-Tier Letter Tray",
+      "quantity": "5",
+      "unit_price": "5.00",
+      "total_price": "25.00"
+    }
+  ],
+  "subtotal": "2200.00",
+  "taxes": [
+    {
+      "type": "HS/A",
+      "amount": "1100.00"
+    },
+    {
+      "type": "VAT",
+      "amount": "1000.00"
+    },
+    {
+      "type": "HS/A",
+      "amount": "75.00"
+    },
+    {
+      "type": "VAT",
+      "amount": "25.00"
+    }
+  ],
+  "total_amount": "2200.00",
+  "currency": "USD",
+  "payment_terms": "Due Date: Jan 10th, 2022"
+}

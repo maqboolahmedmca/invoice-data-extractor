@@ -1,0 +1,34 @@
+{
+    "invoice_number": "string",
+    "invoice_date_utc": "string (ISO 8601 UTC date)",
+    "supplier": {
+        "name": "string",
+        "address": "string",
+        "contact": "string",
+        "tax_id": "string"
+    },
+    "buyer": {
+        "name": "string",
+        "address": "string",
+        "contact": "string",
+        "tax_id": "string"
+    },
+    "items": [
+        {
+            "description": "string",
+            "quantity": "number",
+            "unit_price": "number",
+            "total_price": "number"
+        }
+    ],
+    "subtotal": "number",
+    "taxes": [
+        {
+            "type": "string",
+            "amount": "number"
+        }
+    ],
+    "total_amount": "number",
+    "currency": "string",
+    "payment_terms": "string"
+}
